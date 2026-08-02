@@ -1,4 +1,4 @@
-package ex_13_Functions;
+package javapractice.ex_13_Functions;
 
 import java.util.Scanner;
 

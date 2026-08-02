@@ -1,4 +1,4 @@
-package ex_16_Arrays;
+package javapractice.ex_16_Arrays.programs;
 
 public class Lab156_SUM_OF_ARRAYS {
     public static void main(String[] args) {

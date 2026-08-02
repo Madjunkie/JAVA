@@ -1,4 +1,4 @@
-package ex_16_Arrays;
+package javapractice.ex_16_Arrays.programs;
 
 public class Lab164_2nd_highlest_Array {
     public static void main(String[] args) {

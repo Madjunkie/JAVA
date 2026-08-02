@@ -1,4 +1,4 @@
-package ex_16_Arrays;
+package javapractice.ex_16_Arrays.programs;
 
 import java.util.Scanner;
 

@@ -114,4 +114,279 @@ public class Lab103_For_If_LOOP {
             System.out.println(evenCounter);
         }
     }
+
+    //======================================================================
+    // Senior SDET Concepts
+    //======================================================================
+
+    /*
+     * ======================= Senior SDET Concepts ==========================
+     *
+     * 1. for Loop
+     * ----------------------------------------------------------------------
+     * Syntax:
+     *
+     * for (Initialization; Condition; Updation) {
+     *      // Code
+     * }
+     *
+     * Execution Order:
+     * Initialization -> Condition -> Body -> Updation -> Condition...
+     *
+     * Initialization executes only once.
+     * Condition executes before every iteration.
+     * Updation executes after every iteration.
+     *
+     * ----------------------------------------------------------------------
+     * 2. Components of a for Loop
+     * ----------------------------------------------------------------------
+     * Initialization :
+     *      Executes only once.
+     *      Used to initialize loop variable.
+     *
+     * Condition :
+     *      Returns true or false.
+     *      If true -> loop continues.
+     *      If false -> loop terminates.
+     *
+     * Updation :
+     *      Increments/Decrements the loop variable.
+     *
+     * Example:
+     *
+     * for(int i=0; i<5; i++)
+     *
+     * Initialization -> i = 0
+     * Condition      -> i < 5
+     * Updation       -> i++
+     *
+     * ----------------------------------------------------------------------
+     * 3. Empty for Loop
+     * ----------------------------------------------------------------------
+     * A for loop can have an empty body.
+     *
+     * Example:
+     *
+     * for(int i=0;i<10;i++){}
+     *
+     * Mostly used when only iteration is required without any processing.
+     *
+     * ----------------------------------------------------------------------
+     * 4. Variable Declaration Outside Loop
+     * ----------------------------------------------------------------------
+     * Loop variable can also be declared outside the for loop.
+     *
+     * Example:
+     *
+     * int i = 10;
+     * for(; i>0; i--)
+     *
+     * Advantage:
+     * Variable can be accessed even after the loop completes.
+     *
+     * ----------------------------------------------------------------------
+     * 5. Different Data Types
+     * ----------------------------------------------------------------------
+     * Java allows any numeric data type inside a for loop.
+     *
+     * Examples:
+     *
+     * int
+     * long
+     * float
+     * double
+     * char
+     *
+     * Interview Note:
+     * boolean is NOT allowed as a loop variable.
+     *
+     * ----------------------------------------------------------------------
+     * 6. Pre Increment vs Post Increment
+     * ----------------------------------------------------------------------
+     * i++
+     * Returns current value and then increments.
+     *
+     * ++i
+     * Increments first and then returns value.
+     *
+     * Inside a for loop:
+     *
+     * i++
+     * ++i
+     *
+     * Both behave exactly the same because the returned value is ignored.
+     *
+     * ----------------------------------------------------------------------
+     * 7. Even and Odd Number Logic
+     * ----------------------------------------------------------------------
+     * Even Number:
+     *
+     * number % 2 == 0
+     *
+     * Odd Number:
+     *
+     * number % 2 != 0
+     *
+     * Very common interview logic.
+     *
+     * ----------------------------------------------------------------------
+     * 8. break Statement
+     * ----------------------------------------------------------------------
+     * break immediately terminates the loop.
+     *
+     * Control moves to the first statement after the loop.
+     *
+     * Used when the required result is already found.
+     *
+     * Example:
+     *
+     * Searching an element.
+     * Login successful.
+     * Stop reading file.
+     *
+     * ----------------------------------------------------------------------
+     * 9. continue Statement
+     * ----------------------------------------------------------------------
+     * continue skips the current iteration.
+     *
+     * Remaining statements inside the loop are skipped.
+     *
+     * Next iteration starts immediately.
+     *
+     * Used for filtering unwanted data.
+     *
+     * Example:
+     *
+     * Skip failed records.
+     * Skip odd numbers.
+     * Skip invalid test data.
+     *
+     * ----------------------------------------------------------------------
+     * 10. Infinite Loop
+     * ----------------------------------------------------------------------
+     * Example:
+     *
+     * for(;;)
+     *
+     * Runs forever until break is encountered.
+     *
+     * ----------------------------------------------------------------------
+     * 11. Time Complexity
+     * ----------------------------------------------------------------------
+     * Normal for loop:
+     *
+     * O(n)
+     *
+     * Nested for loop:
+     *
+     * O(n²)
+     *
+     * Triple nested:
+     *
+     * O(n³)
+     *
+     * Frequently asked in interviews.
+     *
+     * ----------------------------------------------------------------------
+     * 12. Common Mistakes
+     * ----------------------------------------------------------------------
+     * ❌ Wrong condition causing infinite loop.
+     *
+     * ❌ Missing increment/decrement.
+     *
+     * ❌ Modifying loop variable inside loop body unnecessarily.
+     *
+     * ❌ Off-by-One Errors
+     *
+     * Example:
+     *
+     * i <= 10
+     *
+     * executes 11 times.
+     *
+     * i < 10
+     *
+     * executes 10 times.
+     *
+     * ----------------------------------------------------------------------
+     * 13. SDET Real-Time Usage
+     * ----------------------------------------------------------------------
+     * for loops are heavily used in Automation Frameworks.
+     *
+     * Examples:
+     *
+     * ✔ Reading Excel rows
+     * ✔ Iterating WebElements
+     * ✔ Validating Table Data
+     * ✔ Reading JSON Arrays
+     * ✔ API Response Validation
+     * ✔ Database Result Verification
+     * ✔ Capturing Screenshot for Multiple Browsers
+     * ✔ Executing Data Driven Tests
+     *
+     * Example:
+     *
+     * for(WebElement element : elements){
+     *      System.out.println(element.getText());
+     * }
+     *
+     * ----------------------------------------------------------------------
+     * 14. Interview Questions
+     * ----------------------------------------------------------------------
+     * Q1. Can we declare multiple variables in a for loop?
+     * Answer:
+     * Yes.
+     *
+     * for(int i=0, j=10; i<j; i++, j--)
+     *
+     * ---------------------------------------------------
+     *
+     * Q2. Can initialization be omitted?
+     * Yes.
+     *
+     * ---------------------------------------------------
+     *
+     * Q3. Can updation be omitted?
+     * Yes.
+     *
+     * ---------------------------------------------------
+     *
+     * Q4. Can condition be omitted?
+     * Yes.
+     *
+     * for(;;)
+     *
+     * creates an infinite loop.
+     *
+     * ---------------------------------------------------
+     *
+     * Q5. Difference between break and continue?
+     *
+     * break
+     * -----
+     * Exits the loop completely.
+     *
+     * continue
+     * --------
+     * Skips only the current iteration.
+     *
+     * ----------------------------------------------------------------------
+     * 15. Best Practices
+     * ----------------------------------------------------------------------
+     * ✔ Use meaningful loop variable names when possible.
+     *
+     * ✔ Keep loop conditions simple and readable.
+     *
+     * ✔ Avoid modifying loop variables inside the loop body.
+     *
+     * ✔ Use break only when early termination is required.
+     *
+     * ✔ Use continue only when skipping specific conditions improves readability.
+     *
+     * ✔ Prefer enhanced for-each loops when index access is not required.
+     *
+     * ======================================================================
+     */
+
+
 }

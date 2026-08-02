@@ -1,6 +1,4 @@
-package ex_16_Arrays;
-
-import java.util.Arrays;
+package javapractice.ex_16_Arrays.programs;
 
 public class Lab153_Arrays_Max_Min {
     public static void main(String[] args) {

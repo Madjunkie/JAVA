@@ -1,4 +1,4 @@
-package ex_17_OOPs;
+package javapractice.ex_17_OOPs;
 
 public class Animal {
 
