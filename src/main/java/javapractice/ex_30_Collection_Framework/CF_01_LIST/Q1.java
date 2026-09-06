@@ -1,9 +1,5 @@
 package ex_30_Collection_Framework.CF_01_LIST;
 
-import ex_17_OOPs.Person;
-
-import java.io.FileInputStream;
-
 public class Q1 {
     public static void main(String[] args) {
         Person1 p1 = new Person1();

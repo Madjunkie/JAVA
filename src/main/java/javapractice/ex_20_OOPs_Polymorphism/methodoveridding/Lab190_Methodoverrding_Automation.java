@@ -1,4 +1,4 @@
-package ex_20_OOPs_Polymorphism.methodoveridding;
+package javapractice.ex_20_OOPs_Polymorphism.methodoveridding;
 
 public class Lab190_Methodoverrding_Automation {
     public static void main(String[] args) {

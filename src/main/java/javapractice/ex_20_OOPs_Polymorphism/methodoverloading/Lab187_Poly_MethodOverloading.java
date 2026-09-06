@@ -1,4 +1,4 @@
-package ex_20_OOPs_Polymorphism.methodoverloading;
+package javapractice.ex_20_OOPs_Polymorphism.methodoverloading;
 
 public class Lab187_Poly_MethodOverloading {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package ex_23_OOPs_Super_Abstraction.abstraction;
+package javapractice.ex_23_OOPs_Super_Abstraction.abstraction;
 
 public class Lab189_Multiple_Inheritance_Solved {
 }

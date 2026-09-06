@@ -1,4 +1,4 @@
-package ex_19_OOPs_Part2.OOPs_01_inheritance.multipleheritance;
+package javapractice.ex_19_OOPs_Part2.OOPs_01_inheritance.multipleheritance;
 
 public class Son //extends Father1,Father2{
 {
