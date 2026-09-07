@@ -1,4 +1,4 @@
-package ex_30_Collection_Framework.CF_04_MAP;
+package javapractice.ex_30_Collection_Framework.CF_04_MAP;
 
 import java.util.Map;
 

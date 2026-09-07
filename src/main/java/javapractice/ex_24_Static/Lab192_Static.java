@@ -3,6 +3,7 @@ package ex_24_Static;
 public class Lab192_Static {
 
     public static void main(String[] args) {
+
         Student s1 = new Student(23);
         Student s2 = new Student(33);
 
@@ -17,14 +18,16 @@ public class Lab192_Static {
 }
 
 class Student {
-    int age; //  Non Static or Instance Variable , Attribute,
+
+    int age; // Non Static or Instance Variable, Attribute
+
     static String course_name = "ATB";
 
-    public Student(int age_c){
+    public Student(int age_c) {
         this.age = age_c;
     }
 
-    static void m1(){
+    static void m1() {
         System.out.println("I am static Method");
     }
 
